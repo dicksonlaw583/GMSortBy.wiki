@@ -10,8 +10,8 @@ sortby_index(index, [asc])
 
 | Argument | Type | Description |
 | :-- | :-- | :-- |
-| `index` | Real | The index position to sort by |
-| `asc` | Bool | *Optional: Sort in ascending (true) or descending (false) order. Default: true* |
+| `index` | `Real` | The index position to sort by |
+| `asc` | `Bool` | *Optional: Sort in ascending (true) or descending (false) order. Default: true* |
 
 ## Example
 

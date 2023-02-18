@@ -10,8 +10,8 @@ sortby_key(key, [asc])
 
 | Argument | Type | Description |
 | :-- | :-- | :-- |
-| `key` | String | The key to sort by |
-| `asc` | Bool | *Optional: Sort in ascending (true) or descending (false) order. Default: true* |
+| `key` | `String` | The key to sort by |
+| `asc` | `Bool` | *Optional: Sort in ascending (true) or descending (false) order. Default: true* |
 
 ## Example
 
