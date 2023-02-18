@@ -8,6 +8,18 @@ GMSortBy creates comparer methods for the second parameter of the built-in GM fu
 - 0 if `a` and `b` are equal
 - 1 if `a` should come after `b`
 
+Here is an example using `sortby_key` to sort an array of structs by the key `"hp"`:
+
+```gml
+array_sort(units, sortby_key("hp"));
+```
+
+Which is effectively equivalent to:
+
+```gml
+array_sort(units, function(a, b) { return a.hp - b.hp; });
+```
+
 # Function Listings
 
 - [[sortby_index]]
