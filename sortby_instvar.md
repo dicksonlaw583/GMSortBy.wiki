@@ -31,26 +31,8 @@ var array = [
 
 //Sort ascending by variable "x"
 array_sort(array, sortby_instvar("x"));
-show_debug_message(array); /*
-[
-	inst1C,
-	inst2B,
-	inst3A,
-	inst4E,
-	inst5D,
-]
-*/
 
 //Sort descending by variable "y"
 array_sort(array, sortby_instvar("y", false));
-show_debug_message(array); /*
-[
-	inst4E,
-	inst5D,
-	inst1C,
-	inst2B,
-	inst3A,
-]
-*/
 ```
 
